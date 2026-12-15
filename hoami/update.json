@@ -1,4 +1,4 @@
 {
-  "noidia": { "versionCode": 2, "versionName": "1.1.0", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-NoiDia.apk", "notes": "Thêm chứng khoán, giá nông sản, thẻ thời tiết mới, tự cập nhật." },
+  "noidia": { "versionCode": 4, "versionName": "1.2.0", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-NoiDia.apk", "notes": "Nói “mở …” phát luôn video YouTube, tìm khoảng cách giữa các tỉnh, giá vàng nhẫn 9999, giá bạc, hỏi đáp lịch sử Việt Nam." },
   "quocte": { "versionCode": 3, "versionName": "1.2.0", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-QuocTe.apk", "notes": "Nói “mở …” phát luôn video YouTube, tìm khoảng cách giữa các tỉnh, giá vàng nhẫn 9999, giá bạc, hỏi đáp lịch sử Việt Nam." }
 }
