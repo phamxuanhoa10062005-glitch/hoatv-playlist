@@ -1,4 +1,4 @@
 {
   "noidia": { "versionCode": 4, "versionName": "1.2.0", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-NoiDia.apk", "notes": "Nói “mở …” phát luôn video YouTube, tìm khoảng cách giữa các tỉnh, giá vàng nhẫn 9999, giá bạc, hỏi đáp lịch sử Việt Nam." },
-  "quocte": { "versionCode": 3, "versionName": "1.2.0", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-QuocTe.apk", "notes": "Nói “mở …” phát luôn video YouTube, tìm khoảng cách giữa các tỉnh, giá vàng nhẫn 9999, giá bạc, hỏi đáp lịch sử Việt Nam." }
+  "quocte": { "versionCode": 4, "versionName": "1.2.1", "url": "https://raw.githubusercontent.com/phamxuanhoa10062005-glitch/hoatv-playlist/refs/heads/main/hoami/HoaMi-QuocTe.apk", "notes": "Kích hoạt xong là dùng mic mới của Hòa Mi, không qua Google Assistant. Giữ nút mic để nói, thả ra là xong câu. Kéo sang phải để chọn YouTube cho giọng nói (TizenTube / YouTube gốc). “Mở nhạc trẻ”, “nhạc trẻ trong YouTube” mở YouTube như app mẫu." }
 }
